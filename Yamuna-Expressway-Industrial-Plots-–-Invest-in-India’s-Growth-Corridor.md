@@ -35,13 +35,23 @@ Investing in industrial plots requires careful evaluation of location, size, and
 For businesses, investors, and manufacturers looking for a high-return, strategically located industrial plot, **[Yamuna Expressway industrial plots](https://www.ermglobalinvestors.com/industrial-plots/)** are an excellent choice. With Jewar Airport nearby, government-regulated schemes, and growing industrial ecosystem, the corridor promises strong ROI.
  Partnering with ERM Global Investors guarantees a smooth, transparent, and profitable investment journey.
 ### Frequently Asked Questions (FAQ)
-Q1. Where are the Yamuna Expressway industrial plots located?
+
+**Q1. Where are the Yamuna Expressway industrial plots located?**
+
 Ans: They are in YEIDA sectors along Yamuna Expressway near Jewar Airport.
-Q2. What sizes are available?
+
+**Q2. What sizes are available?**
+
 Ans: Plots range from 500 Sqm to 10,000+ Sqm, suitable for small and large businesses.
-Q3. What is the starting price?
+
+**Q3. What is the starting price?**
+
 Ans: Prices start around ₹2 Crore, depending on size and sector.
-Q4. How are these plots allotted?
+
+**Q4. How are these plots allotted?**
+
 Ans: Plots are allocated via YEIDA E-Auctions, ensuring transparency.
-Q5. How does ERM Global Investors help investors?
+
+**Q5. How does ERM Global Investors help investors?**
+
 Ans: They provide sector guidance, plot selection advice, and legal/documentation support for secure investment.
