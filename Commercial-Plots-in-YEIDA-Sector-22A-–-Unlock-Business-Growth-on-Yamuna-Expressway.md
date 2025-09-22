@@ -1,6 +1,6 @@
 ## Introduction
 The demand for **[commercial plots](https://www.ermglobalinvestors.com/commercial-plots/)** on **Yamuna Expressway** is touching new heights, thanks to the development of Jewar International Airport and the rapid industrial growth in the region. Investors, entrepreneurs, and established businesses are eyeing the YEIDA (Yamuna Expressway Industrial Development Authority) sectors for their future ventures. Among these, **Sector 22A commercial plots** stand out as a golden opportunity. With clear allotment policies, prime road connectivity, and access to upcoming mega infrastructure projects, these plots are shaping the next business hub of North India.
-About the Project – Plot Details
+## About the Project – Plot Details
 YEIDA’s commercial plots are designed to meet the needs of retail shops, offices, showrooms, and business complexes. The plots start from 112 sqm and are available on a 120-metre-wide road, offering excellent visibility and easy access. Many plots are two-sided open, giving them an edge for design flexibility and high footfall.
 * **Minimum Plot Size:** 112 sqm
 
