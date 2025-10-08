@@ -1,3 +1,5 @@
+
+![The Future Hub for Business and Manufacturing Growth](https://github.com/user-attachments/assets/f25d4998-9b0e-448d-aa00-2eeb78ee9701)
 ## Introduction
 The Yamuna Expressway Industrial Development Authority (YEIDA) is not only molding the lives of people through the construction of houses, but it is also molding India’s next big business corridor. As the Delhi NCR sprawls towards the south, industries are moving to the area along the Yamuna Expressway, which is the closest route to the forthcoming Noida International Airport (Jewar).
 This area is quickly turning out to be the most attractive location for the country’s industrial plots, warehousing, and logistics operations. By the end of this year, YEIDA industrial land will be named the “smart investment zone” of 2025 that we can’t afford to miss.
