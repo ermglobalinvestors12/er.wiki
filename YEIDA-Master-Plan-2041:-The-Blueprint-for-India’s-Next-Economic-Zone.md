@@ -1,3 +1,5 @@
+
+![YEIDA Master Plan 2041 The Blueprint for India’s Next Economic Zone](https://github.com/user-attachments/assets/20563b2c-1f55-4388-b0c9-19aa130d0fbb)
 ## Introduction
 If you’ve been watching the rapid rise of the Jewar Airport region, one thing is clear — this is not just another real estate story. It’s a complete transformation of how land, infrastructure, and business come together under a single vision — YEIDA Master Plan 2041.
 The Yamuna Expressway Industrial Development Authority (YEIDA) has laid down a clear and ambitious roadmap for 2041. It’s not about selling land; it’s about building a smart, connected, and future-ready region that can compete with global cities.
