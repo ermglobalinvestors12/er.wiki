@@ -1,3 +1,5 @@
+
+![YEIDA The New Investment Hub of Uttar](https://github.com/user-attachments/assets/13cf3425-5951-4219-83a3-54142fd777f2)
 ## Introduction
 The Yamuna Expressway Industrial Development Authority (YEIDA) is becoming one of the fastest-growing development zones in Uttar Pradesh. It connects Greater Noida to Agra through the Yamuna Expressway and is home to major industrial, residential, and institutional projects. The growth around this area is setting new standards for urban development in India.
 ## What Makes YEIDA Special
