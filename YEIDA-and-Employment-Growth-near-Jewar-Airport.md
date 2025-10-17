@@ -1,10 +1,12 @@
 
 ## Introduction
 The Yamuna Expressway Industrial Development Authority (YEIDA) is not only developing land and infrastructure but also creating a wave of new employment opportunities. With projects surrounding the Jewar International Airport, the entire region is turning into a major hub for industries, businesses, and startups. As construction and industries expand, lakhs of jobs are expected to be created in the coming years.
+
 **Need more information? Click on this link:-** https://www.ermglobalinvestors.com/industrial-plots/ 
 ## The Economic Impact of YEIDA Development
 The ongoing development under YEIDA has already started transforming the area. The construction of industrial sectors, residential townships, data centers, logistics hubs, and educational institutions is bringing employment to thousands of people. From engineers and architects to daily wage workers and office employees, job creation is happening across every level.
 Once the Jewar Airport becomes operational, the demand for manpower will increase sharply in aviation, transport, hospitality, and retail sectors. This will give both residents and new job seekers a chance to work closer to home instead of migrating to big cities.
+
 **Need more information? Click on this link:-**https://www.ermglobalinvestors.com/logistics-park-land/ 
 ## Industries Driving Employment Growth
 YEIDA is attracting investment in multiple sectors like electronics, IT, manufacturing, logistics, and healthcare. The Medical Devices Park, Apparel Park, and Toy Park under YEIDA are already offering thousands of jobs. These industries not only bring employment but also support smaller businesses such as supply chains, local shops, and service providers.
